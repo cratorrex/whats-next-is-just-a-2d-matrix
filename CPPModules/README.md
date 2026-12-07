@@ -35,7 +35,7 @@ The second exercise is interesting... maybe I didn't do the first one right, but
 Well, with that out of the way, how may I give you a `pointer` to my `reference`?  
 No tricks, just literally cast to `*` and `&` respectively.
 
-
+I was just about to close shop earlier, but ***Harl*** just *had* to walk in and complain about anything and everything... He really just has no `filter`... until now.
 
 ### Resources
 [`new`](https://stackoverflow.com/questions/16749954/ddg#16750072) and [`delete`](https://stackoverflow.com/questions/13223399/ddg#13223431)
@@ -48,4 +48,20 @@ https://en.cppreference.com/cpp/io/c/fopen
 https://en.cppreference.com/cpp/header/fstream  
 https://cplusplus.com/reference/fstream/
 
-Duck AI: opting to try Claude Haiku 5.5
+[Harl just knows what to say at the wrong time...](https://www.geeksforgeeks.org/cpp/function-pointers-and-callbacks-in-cpp/)  
+also, the solution is f***ed
+
+Duck AI: opting to try Claude Haiku 5.5 (didn't really work... bleh)  
+Online resources and peer advice FTW!
+
+## CPP 02
+### C++ - Module 02 Ad-hoc polymorphism, operator overloading and the Orthodox Canonical class form
+
+You look like you have been tasked with a lot of things... A class to calculate `Fixed` values? That seems rather Orthodox...
+
+
+
+### Resources
+https://www.cprogramming.com/tutorial/floating_point/understanding_floating_point.html
+https://hackmd.io/@ChloeIsCoding/S1D-y80bll <-- Use memory allocation :D (FUN!)
+https://www.geeksforgeeks.org/cpp/const-keyword-in-cpp/
