@@ -31,8 +31,12 @@ We reach a rather unique problem in this level. The given `127` heads are invali
 All hosts want to communicate alternatively. Not much different than a normal exercise.
 ### Level 4
 What's a `/27`? Well that's just shorthand for the Subnet mask `255.255.255.224`. (I actually had to make the table for this, to reference from...)  
-Regardless, this still needs to adhere to the router's subnet mask.
-
+Regardless, this still needs to adhere to the router's subnet mask.  
+Additionally, the network route *should not clash* to avoid multiple references.
+### Level 5
+Reference to the router as your gateway/route.
+### Level 6
+Routes should be two-way.
 
 ## Submission Details
 The 10 exported Configuration files, as `.json` files, are located at the project's root.
