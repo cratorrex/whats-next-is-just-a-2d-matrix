@@ -16,7 +16,7 @@ NAME := Fixed
 
 # rules $(NAME), all, clean, fclean, re
 
-all: $(NAME) $(D_NAME)
+all: $(NAME)
 
 $(NAME): $(OBJ)
 	$(CPP) $(CPP_FLAGS) $(CPP_AFLAGS) $(OBJ) -o $(NAME)
