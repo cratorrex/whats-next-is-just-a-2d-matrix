@@ -59,9 +59,21 @@ Online resources and peer advice FTW!
 
 You look like you have been tasked with a lot of things... A class to calculate `Fixed` values? That seems rather Orthodox...
 
-
+Nothing much to say, but a lot of copying to do.
 
 ### Resources
 https://www.cprogramming.com/tutorial/floating_point/understanding_floating_point.html
 https://hackmd.io/@ChloeIsCoding/S1D-y80bll <-- Use memory allocation :D (FUN!)
 https://www.geeksforgeeks.org/cpp/const-keyword-in-cpp/
+
+## CPP 03
+### C++ - Module 03 Inheritance
+
+It's called a PROTECTED CLASS, being VIRTUAL-ly PUBLIC-ly inherited...
+
+### Resources
+https://en.cppreference.com/cpp/types/numeric_limits <-- Turns out, I do need to know what the equivalent cpp header is!
+
+https://www.geeksforgeeks.org/cpp/inheritance-in-c/ <-- Useful up to a point, but it's basic concepts
+
+https://www.learncpp.com/cpp-tutorial/virtual-base-classes/ <-- HolUp, I thought this was the next module...
