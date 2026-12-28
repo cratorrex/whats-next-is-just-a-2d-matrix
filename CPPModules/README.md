@@ -63,7 +63,9 @@ Nothing much to say, but a lot of copying to do.
 
 ### Resources
 https://www.cprogramming.com/tutorial/floating_point/understanding_floating_point.html
+
 https://hackmd.io/@ChloeIsCoding/S1D-y80bll <-- Use memory allocation :D (FUN!)
+
 https://www.geeksforgeeks.org/cpp/const-keyword-in-cpp/
 
 ## CPP 03
