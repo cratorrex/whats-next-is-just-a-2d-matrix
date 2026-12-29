@@ -33,9 +33,9 @@ ClapTrap::ClapTrap(const ClapTrap& copy) : name(copy.name),
 
 ClapTrap& ClapTrap::operator=(const ClapTrap& copy)
 {
+	std::cout << "ClapTrap Copy assignment constructor called.\n";
 	if (this != &copy)
 	{
-		std::cout << "ClapTrap Copy assignment constructor called.\n";
 		name = copy.name;
 		hitPoints = copy.hitPoints;
 		energyPoints = copy.energyPoints;
